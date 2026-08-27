@@ -1,0 +1,13 @@
+field,affected_protocols,difficulty,how_to_fill
+contract_address,"REALT, TRU, bCSPX, ACRED",HARD,No confirmable on-chain address exists yet. Manual: issuer site / Etherscan search.
+issuer_name,all 21,EASY,"Public knowledge, not yet transcribed. ~1hr manual entry."
+custodian_name,all 21,MEDIUM,"Some publicly documented (e.g. BUIDL/BNY Mellon), others need prospectus review."
+regulatory_jurisdiction,all 21,MEDIUM,Cross-reference with existing AC-0X classification for a first pass.
+aum_usd + source + timestamp,all 21,EASY-MEDIUM,"AUM figures already exist in 09_compute_qmps.py as hardcoded constants with partial reasoning comments -- needs primary-source citation added, not collected from scratch."
+duration_years + source,all 21,MEDIUM,Manual: issuer prospectus / fund factsheet.
+governance_doc_url,all 21,MEDIUM-HARD,"Needed for GFS rescoring regardless -- same task, do once."
+GFS component scores (4 per protocol),all 21,HARD,"Confirmed S_gov still legacy-rubric-based, not GFS. Recommend as dedicated follow-up."
+s_comp proxy evidence,10 of 21,MEDIUM,"CORRECTED: 11/21 already have confirmed evidence in 09_compute_qmps.py PROXY_OVERRIDE. Remaining 10 (OGM,CFG,USDY,WTGXX,bCSPX,USYC,REALT,ACRED,TNGBL,TRU) are unannotated."
+s_dur / s_aum raw value + source,all 21,MEDIUM,Values exist as hardcoded constants in 09_compute_qmps.py; need primary-source citations added.
+"asset_class for USDtb, OGM",2 protocols,EASY,Tentative AC-08 already drafted; needs author confirmation.
+oracle provider identity per tx,all oracle_dependent rows,HARD,Needs internal-transaction tracing (txlistinternal/debug_traceTransaction) -- separate collection pass.

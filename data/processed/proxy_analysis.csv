@@ -1,0 +1,11 @@
+protocol,is_proxy,proxy_type,n_functions
+bIB01,True,Transparent/UUPS,5
+BUIDL,False,None,4
+CPOOL,False,None,25
+FIDU,True,None,5
+MPL,False,None,23
+OUSG,True,Transparent/UUPS,5
+PAXG,True,Transparent/UUPS,5
+SPIKO,False,None,0
+USDTB,True,Transparent/UUPS,5
+USTB,False,None,0

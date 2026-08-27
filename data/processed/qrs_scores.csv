@@ -1,0 +1,22 @@
+protocol_id,protocol_name,S_dur,S_aum,S_exp,S_comp,S_comp_source,S_gov,QRS_eq,QRS_min_r,QRS_max_r,Tier_eq,Stability_Class,AUM_B_Q1_2026
+OGM,Ondo Global Markets,10,20,15,15,default (Unknown),20,80,70.0,90.0,Critical,CONDITIONALLY CRITICAL,1.13
+CFG,Centrifuge,15,20,15,15,default (Unknown),8,73,63.5,81.5,High,CRITICAL-POTENTIAL,1.5
+USDY,Ondo USDY,2,20,15,15,default (Unknown),20,72,54.0,86.0,High,CRITICAL-POTENTIAL,1.2
+WTGXX,WisdomTree WTGXX,5,15,15,15,default (Unknown),20,70,57.5,80.0,High,CRITICAL-POTENTIAL,0.906
+bCSPX,Backed bCSPX,10,5,15,15,default (Unknown),20,65,50.0,77.5,High,CRITICAL-POTENTIAL,0.095
+USDTB,Ethena USDtb,2,15,15,12,confirmed,20,64,47.0,77.0,High,CRITICAL-POTENTIAL,0.627
+USYC,Circle USYC,2,20,15,15,default (Unknown),12,64,47.0,77.0,High,CRITICAL-POTENTIAL,2.96
+FOBXX,Franklin FOBXX,2,20,15,15,confirmed,12,64,47.0,77.0,High,CRITICAL-POTENTIAL,1.0
+BUIDL,BlackRock BUIDL,2,20,15,15,confirmed,12,64,47.0,77.0,High,CRITICAL-POTENTIAL,2.97
+MPL,Maple Finance,5,15,15,20,confirmed,8,63,47.0,76.5,High,CRITICAL-POTENTIAL,2.1
+bIB01,Backed bIB01,10,10,15,8,confirmed,20,63,53.5,76.5,High,CRITICAL-POTENTIAL,0.12
+SPIKO,Spiko,2,20,15,5,confirmed,20,62,39.0,81.0,High,CRITICAL-POTENTIAL,1.24
+PAXG,Paxos PAXG,2,20,15,12,confirmed,12,61,45.5,75.5,High,CRITICAL-POTENTIAL,2.23
+REALT,RealT,20,5,15,15,default (Unknown),5,60,42.5,75.0,High,CRITICAL-POTENTIAL,0.06
+ACRED,Apollo ACRED,10,5,15,15,default (Unknown),12,57,46.0,66.0,High,CONDITIONALLY HIGH,0.09
+TNGBL,Tangible USDR,20,2,15,15,default (Unknown),5,57,36.5,73.5,High,CONDITIONALLY HIGH,0.0425
+OUSG,Ondo OUSG,5,15,15,8,confirmed,12,55,43.0,65.0,High,CONDITIONALLY HIGH,1.45
+FIDU,Goldfinch,15,5,15,5,confirmed,8,48,36.5,61.5,Medium,UNSTABLE UP (Medium→High),0.085
+TRU,TrueFi,5,5,15,15,default (Unknown),8,48,36.5,61.5,Medium,UNSTABLE UP (Medium→High),0.072
+USTB,Superstate USTB,2,10,15,8,confirmed,12,47,34.5,58.0,Medium,UNSTABLE UP (Medium→High),0.34
+CPOOL,Clearpool,5,2,15,15,confirmed,8,45,30.5,60.0,Medium,UNSTABLE UP (Medium→High),0.0277

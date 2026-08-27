@@ -1,0 +1,22 @@
+{
+    "MEC_top3_raw": 38.58,
+    "MEC_top3_ci": [
+        27.13,
+        45.51
+    ],
+    "MEC_top6_raw": 59.01,
+    "MEC_top6_ci": [
+        47.73,
+        67.97
+    ],
+    "ODEI_mean": 0.4,
+    "ODEI_ci": [
+        0.245,
+        0.552
+    ],
+    "Top_3_Protocols": [
+        "USYC",
+        "BUIDL",
+        "PAXG"
+    ]
+}

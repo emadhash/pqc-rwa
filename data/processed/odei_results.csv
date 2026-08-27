@@ -1,0 +1,22 @@
+protocol,n_q1_2026_txs,n_oracle_dependent,n_oracle_independent,n_unclassified,classification_rate,ODEI_count,ODEI_value,delta_oracle_count,delta_oracle_value,ODEI_tier,confidence
+CFG,0,0,0,0,0.0,0.78,0.75,0.22,0.25,Tier 1 — Document-Based (no Q1 tx file),MEDIUM
+OGM,0,0,0,0,0.0,0.75,0.72,0.25,0.28,Tier 1 — Document-Based (no Q1 tx file),MEDIUM
+ACRED,0,0,0,0,0.0,0.75,0.72,0.25,0.28,Tier 1 — Document-Based (no Q1 tx file),LOW
+FIDU,236,0,0,236,0.0,0.75,0.7,0.25,0.3,Tier 1 — Document-Based (low CR=0.000),HIGH
+CPOOL,0,0,0,0,0.0,0.72,0.7,0.28,0.3,Tier 1 — Document-Based (no Q1 tx file),MEDIUM
+TNGBL,0,0,0,0,0.0,0.72,0.7,0.28,0.3,Tier 1 — Document-Based (no Q1 tx file),LOW
+bCSPX,0,0,0,0,0.0,0.72,0.7,0.28,0.3,Tier 1 — Document-Based (no Q1 tx file),LOW
+WTGXX,0,0,0,0,0.0,0.7,0.67,0.3,0.33,Tier 1 — Document-Based (no Q1 tx file),MEDIUM
+FOBXX,0,0,0,0,0.0,0.55,0.5,0.45,0.5,Tier 1 — Document-Based (no Q1 tx file),MEDIUM
+USTB,808,297,355,156,0.8069,0.3676,,0.4394,,Tier 3 — Transaction-Count Analysis,HIGH
+USYC,36,8,27,1,0.9722,0.2222,,0.75,,Tier 3 — Transaction-Count Analysis,HIGH
+REALT,0,0,0,0,0.0,0.18,0.15,0.82,0.85,Tier 1 — Document-Based (no Q1 tx file),MEDIUM
+BUIDL,154,0,137,17,0.8896,0.0,,0.8896,,Tier 3 — Transaction-Count Analysis,HIGH
+OUSG,56,0,56,0,1.0,0.0,,1.0,,Tier 3 — Transaction-Count Analysis,HIGH
+bIB01,20,0,16,4,0.8,0.0,,0.8,,Tier 3 — Transaction-Count Analysis,HIGH
+TRU,1000,0,1000,0,1.0,0.0,,1.0,,Tier 3 — Transaction-Count Analysis,HIGH
+USDY,521,0,521,0,1.0,0.0,,1.0,,Tier 3 — Transaction-Count Analysis,HIGH
+PAXG,3000,0,3000,0,1.0,0.0,,1.0,,Tier 3 — Transaction-Count Analysis,HIGH
+SPIKO,21,0,21,0,1.0,0.0,,1.0,,Tier 3 — Transaction-Count Analysis,HIGH
+MPL,142,0,142,0,1.0,0.0,,1.0,,Tier 3 — Transaction-Count Analysis,HIGH
+USDTB,3000,0,2998,2,0.9993,0.0,,0.9993,,Tier 3 — Transaction-Count Analysis,HIGH

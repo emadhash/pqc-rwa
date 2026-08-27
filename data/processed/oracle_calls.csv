@@ -1,0 +1,13 @@
+protocol,n_q1_2026_total,n_oracle_dependent,n_oracle_independent,n_unclassified,oracle_dep_frac,oracle_indep_frac,classification_rate,top_oracle_dep_selectors,unique_dep_selectors,unique_indep_selectors
+USTB,808,297,355,156,0.3676,0.4394,0.8069,{'40c10f19': 297},1,2
+USYC,36,8,27,1,0.2222,0.75,0.9722,{'9dc29fac': 8},1,2
+BUIDL,154,0,137,17,0.0,0.8896,0.8896,{},0,2
+FIDU,236,0,0,236,0.0,0.0,0.0,{},0,0
+OUSG,56,0,56,0,0.0,1.0,1.0,{},0,2
+MPL,142,0,142,0,0.0,1.0,1.0,{},0,2
+PAXG,3000,0,3000,0,0.0,1.0,1.0,{},0,3
+SPIKO,21,0,21,0,0.0,1.0,1.0,{},0,2
+USDTB,3000,0,2998,2,0.0,0.9993,0.9993,{},0,3
+TRU,1000,0,1000,0,0.0,1.0,1.0,{},0,3
+USDY,521,0,521,0,0.0,1.0,1.0,{},0,2
+bIB01,20,0,16,4,0.0,0.8,0.8,{},0,2

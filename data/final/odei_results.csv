@@ -1,0 +1,13 @@
+protocol_id,n_total,n_oracle_dependent,n_oracle_independent,n_unclassified,ODEI_count,classification_rate,reconciles_to_evidence_table
+USTB,808,297,355,156,0.3676,0.8069,True
+USYC,36,8,27,1,0.2222,0.9722,True
+BUIDL,154,0,137,17,0.0,0.8896,True
+FIDU,236,0,0,236,0.0,0.0,True
+MPL,142,0,142,0,0.0,1.0,True
+OUSG,56,0,56,0,0.0,1.0,True
+PAXG,3000,0,3000,0,0.0,1.0,True
+SPIKO,21,0,21,0,0.0,1.0,True
+TRU,1000,0,1000,0,0.0,1.0,True
+USDTB,3000,0,2998,2,0.0,0.9993,True
+USDY,521,0,521,0,0.0,1.0,True
+bIB01,20,0,16,4,0.0,0.8,True
